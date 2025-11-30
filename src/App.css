@@ -1,0 +1,20 @@
+#root {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* .no-link-style {
+  text-decoration: none;
+  color: inherit;
+} */
